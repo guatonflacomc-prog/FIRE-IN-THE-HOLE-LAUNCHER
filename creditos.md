@@ -1,0 +1,8 @@
+creditos
+
+creador jefe de FITH fnf
+couldcrafter
+creador de launcher
+YO !
+GRACIAS ESPECIALES A LOS QUE RESUBEN COSAS LOST MEDIA ANTIGUO EN LUGARES PROFUNDOS DEL INTERNET
+
