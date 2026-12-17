@@ -1,2 +1,4 @@
 # FIRE-IN-THE-HOLE-LAUNCHER
-un launcher de fire in the hole fnf del couldcrafter
+este es un launcher de versiones de fire in the hole fnf por couldcrafter en .bat
+hay un secreto que vas a poder descubrir 
+
